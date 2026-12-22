@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Imported studio
+- Preserve the inspected prototype engine in `public/studio/engine.js` and its host/styles in `src/studio`; the index mounts it after hydration because the engine requires browser DOM APIs.
+- Keep framework dependencies and runtime scaffolding from the Lovable target; the imported source uses the same TanStack stack.
+- Prototype sign-in, AI, CMS, and publishing are simulations, not security boundaries or connected services; do not present them as production capabilities.
+
+- Shared reporting date controls use Shadcn Calendar and Popover mounted into the prototype through a render-event portal; the engine owns applied report ranges so charts, cards and exports stay consistent.

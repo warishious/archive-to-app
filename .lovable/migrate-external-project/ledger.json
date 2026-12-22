@@ -1,0 +1,104 @@
+{
+  "source": "code-archive",
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "TanStack Start app: one route (/) hosting the studio engine (public/studio/engine.js) with styles and a date filter in src/studio",
+      "outcome": "preserve",
+      "status": "verified",
+      "next_action": ""
+    },
+    {
+      "capability": "schema",
+      "source": "No database schema or database SDK in source",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": ""
+    },
+    {
+      "capability": "records",
+      "source": "Sample data arrays inside engine.js; no datastore, no record export",
+      "outcome": "preserve_demo",
+      "status": "verified",
+      "next_action": ""
+    },
+    {
+      "capability": "auth identities",
+      "source": "Simulated sign-in screen in the browser (any email, 6+ character password); no identity provider, no user records",
+      "outcome": "preserve_demo",
+      "status": "verified",
+      "next_action": "Not a security boundary. Real sign-in would need Lovable Cloud if the user wants it."
+    },
+    {
+      "capability": "authorization",
+      "source": "Clinic and branch selection in the browser only",
+      "outcome": "preserve_demo",
+      "status": "verified",
+      "next_action": ""
+    },
+    {
+      "capability": "uploaded file bytes",
+      "source": "Logo is an asset pointer owned by another project (bytes not in archive); favicon bundled",
+      "outcome": "preserve",
+      "status": "verified",
+      "next_action": "Logo bytes recovered (478638 bytes, 2172x724) and stored as an asset of this project; loads on the dev server and preview host. Published delivery not checked."
+    },
+    {
+      "capability": "external providers",
+      "source": "Google Fonts stylesheet only; no fetch/XHR/WebSocket calls in engine; AI, CMS and publishing are simulated in the browser",
+      "outcome": "preserve_demo",
+      "status": "preserved",
+      "next_action": "AI, CMS, email and social publishing are simulated in the source; not connected services."
+    },
+    {
+      "capability": "public endpoints",
+      "source": "Only / and the static engine file",
+      "outcome": "preserve",
+      "status": "verified",
+      "next_action": ""
+    },
+    {
+      "capability": "callbacks",
+      "source": "None detected",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": ""
+    },
+    {
+      "capability": "webhooks",
+      "source": "None detected",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": ""
+    },
+    {
+      "capability": "schedules",
+      "source": "None; calendar statuses are sample data",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": ""
+    },
+    {
+      "capability": "secrets",
+      "source": "No environment variables referenced",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": ""
+    },
+    {
+      "capability": "cutover",
+      "source": "No external callers detected",
+      "outcome": "preserve",
+      "status": "pending",
+      "next_action": "User publishes when ready; published site not checked."
+    },
+    {
+      "capability": "verification",
+      "source": "",
+      "outcome": "verify",
+      "status": "verified",
+      "next_action": "Build OK, 20 tests pass, browser: sign-in screen, workspace pick, six main screens open without errors. Settings screen and exports not exercised."
+    }
+  ],
+  "summary": "Code migration complete: interactive prototype preserved. No database, real sign-in, AI or publishing existed in the source."
+}

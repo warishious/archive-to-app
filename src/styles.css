@@ -75,6 +75,22 @@
 }
 
 :root {
+  --studio-primary: oklch(0.325392929 0.054995972 164.860869);
+  --studio-primary-hover: color-mix(in oklch, var(--studio-primary) 90%, var(--foreground));
+  --seo-health-background: var(--studio-primary);
+  --seo-health-glow: var(--studio-primary);
+  --seo-health-foreground: oklch(0.97 0.01 290);
+  --seo-health-muted: oklch(0.81 0.025 195);
+  --seo-health-mint: oklch(0.82 0.09 164);
+  --seo-health-orange: oklch(0.78 0.13 52);
+  --seo-panel: oklch(0.99 0.005 95);
+  --seo-ink: oklch(0.27 0.04 163);
+  --seo-muted: oklch(0.47 0.025 175);
+  --seo-line: oklch(0.91 0.016 160);
+  --seo-positive: var(--studio-primary);
+  --seo-positive-soft: oklch(0.95 0.025 160);
+  --seo-warning: oklch(0.48 0.12 48);
+  --seo-warning-soft: oklch(0.96 0.03 65);
   --radius: 0.625rem;
   --background: oklch(1 0 0);
   --foreground: oklch(0.129 0.042 264.695);
@@ -82,7 +98,7 @@
   --card-foreground: oklch(0.129 0.042 264.695);
   --popover: var(--card);
   --popover-foreground: var(--card-foreground);
-  --primary: oklch(0.208 0.042 265.755);
+  --primary: var(--studio-primary);
   --primary-foreground: oklch(0.984 0.003 247.858);
   --secondary: oklch(0.968 0.007 247.896);
   --secondary-foreground: oklch(0.208 0.042 265.755);
@@ -94,7 +110,7 @@
   --destructive-foreground: oklch(0.984 0.003 247.858);
   --border: oklch(0.929 0.013 255.508);
   --input: oklch(0.929 0.013 255.508);
-  --ring: oklch(0.704 0.04 256.788);
+  --ring: var(--studio-primary);
   --chart-1: oklch(0.646 0.222 41.116);
   --chart-2: oklch(0.6 0.118 184.704);
   --chart-3: oklch(0.398 0.07 227.392);
@@ -155,4 +171,48 @@
     background-color: var(--color-background);
     color: var(--color-foreground);
   }
+}
+
+/* Shared reporting range picker — matches the reference using the app's green. */
+.report-date-trigger { border-radius: 999px; border-color: var(--border); background: var(--card); color: var(--studio-primary); font: 500 13px Inter, sans-serif; white-space: nowrap; height: 42px; }
+.report-date-trigger svg { width: 17px; height: 17px; }
+.report-date-popover { width: min(840px, calc(100vw - 28px)); max-height: min(760px, calc(100dvh - 32px)); overflow: auto; border-radius: 24px; padding: 18px; background: var(--card); color: var(--foreground); box-shadow: 0 20px 60px -25px color-mix(in srgb, var(--studio-primary) 40%, transparent); z-index: 100; font-family: Inter, sans-serif; --accent: var(--seo-positive-soft); --accent-foreground: var(--studio-primary); }
+.report-date-layout { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 22px; }
+.report-presets { border-radius: 18px; background: var(--secondary); padding: 12px; }
+.report-date-tabs { display: flex; border: 1px solid var(--border); border-radius: 999px; padding: 3px; gap: 3px; }
+.report-date-tabs button { flex: 1; border-radius: 999px; padding: 7px 10px; font-size: 14px; }
+.report-date-tabs button[aria-selected="true"] { background: var(--studio-primary); color: var(--primary-foreground); }
+.report-preset-group h3 { font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: .09em; color: var(--muted-foreground); margin: 20px 0 7px; }
+.report-preset-group button, .report-sample-preset { width: 100%; text-align: left; padding: 9px 10px; border-radius: 999px; margin-bottom: 3px; font-size: 12px; }
+.report-preset-group button:hover, .report-sample-preset:hover { background: var(--seo-positive-soft); }
+.report-preset-group button[aria-pressed="true"] { background: var(--seo-positive-soft); color: var(--studio-primary); font-weight: 600; }
+.report-sample-preset { border: 1px solid var(--border); margin-top: 14px; color: var(--studio-primary); }
+.report-calendar { width: 100%; padding: 6px 0 16px; --cell-size: 2rem; }
+.report-calendar .rdp-months { gap: 20px; justify-content: space-between; }
+.report-calendar .rdp-month { min-width: 0; }
+.report-calendar .rdp-month_caption { font-size: 16px; height: 40px; }
+.report-date-footer { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px; border-top: 1px solid var(--border); padding-top: 16px; }
+.report-date-fields { display: flex; align-items: end; gap: 9px; }
+.report-date-fields label { min-width: 0; }
+.report-date-fields label span { display: block; font-size: 10px; color: var(--muted-foreground); margin-bottom: 4px; }
+.report-date-fields input { width: 145px; max-width: 100%; border: 1px solid var(--border); background: var(--secondary); color: var(--foreground); padding: 9px 10px; border-radius: 999px; font-size: 12px; }
+.report-date-actions { display: flex; gap: 8px; }
+.report-date-actions button { border-radius: 999px; }
+.report-date-hint, .report-date-validation { font-size: 11px; color: var(--muted-foreground); margin-top: 12px; }
+.report-date-validation { color: var(--seo-warning); }
+#studio-root .report-note { font-size: 11px; color: var(--seo-muted); margin: 12px 0 0; }
+#studio-root .report-empty { color: var(--seo-muted); padding: 30px 12px; font-size: 13px; }
+@media (max-width: 700px) {
+  .report-date-layout { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .report-presets { padding: 10px; }
+  .report-preset-group { display: inline-block; width: 50%; vertical-align: top; padding: 0 4px; }
+  .report-preset-group h3 { margin-top: 10px; }
+  .report-preset-group button { padding: 6px; }
+  .report-sample-preset { margin-top: 4px; padding: 5px 10px; }
+  .report-calendar .rdp-months { justify-content: center; }
+  .report-date-fields { width: 100%; }
+  .report-date-fields label { flex: 1; }
+  .report-date-fields input { width: 100%; }
+  .report-date-actions { margin-left: auto; }
+  .report-date-popover { padding: 12px; }
 }
