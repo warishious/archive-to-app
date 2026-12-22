@@ -400,3 +400,9 @@
 @layer polish {
 #studio-root .seo-pages-row .spcard .sp-arc svg{width:80px!important;height:auto!important;display:block!important}
 }
+@layer polish {
+#studio-root .ph.seo-ph h1{font-size:clamp(25px,2.5vw,31px)!important;line-height:1.14!important}
+#studio-root .ph.seo-ph p{font-size:14.5px!important;margin-top:8px!important}
+#studio-root .ph.seo-ph .seo-controls>.btn{height:42px!important;border-radius:999px!important;margin:0!important;display:inline-flex!important;align-items:center!important;padding-top:0!important;padding-bottom:0!important}
+#studio-root .ph.seo-ph .end>.seo-updated{font-size:11px!important;padding:0 6px 0 0!important}
+}

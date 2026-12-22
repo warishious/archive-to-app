@@ -83,7 +83,7 @@
   --seo-health-muted: oklch(0.81 0.025 195);
   --seo-health-mint: oklch(0.82 0.09 164);
   --seo-health-orange: oklch(0.78 0.13 52);
-  --seo-panel: oklch(0.99 0.005 95);
+  --seo-panel: var(--card);
   --seo-ink: oklch(0.27 0.04 163);
   --seo-muted: oklch(0.47 0.025 175);
   --seo-line: oklch(0.91 0.016 160);
@@ -230,18 +230,18 @@
 .report-date-hint, .report-date-validation { font-size: 11px; color: var(--muted-foreground); margin-top: 12px; }
 .report-date-validation { color: var(--seo-warning); }
 #studio-root .seo-ph { align-items: flex-start !important; }
-#studio-root .seo-ph > div:first-child { flex: 1 1 0; min-width: 0; }
+#studio-root .seo-ph > div:first-child { flex: 1 1 280px; min-width: 0; }
 /* The imported studio styles sit in a layer whose !important rules win, so align the children instead of the row. */
-#studio-root .seo-ph .seo-dl { flex: none; flex-direction: column; flex-wrap: nowrap; margin-top: 26px; }
+#studio-root .seo-ph .seo-dl { flex: none; flex-direction: column; flex-wrap: nowrap; margin-top: 22px; }
 #studio-root .seo-ph .seo-dl > * { align-self: flex-end; }
-#studio-root .seo-ph .seo-filter-row { flex: 0 0 100%; display: flex; justify-content: flex-end; }
+#studio-root .seo-controls { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: 10px; }
 #studio-root .report-note { font-size: 11px; color: var(--seo-muted); margin: 12px 0 0; }
 #studio-root .report-empty { color: var(--seo-muted); padding: 30px 12px; font-size: 13px; }
 @media (max-width: 760px) {
   #studio-root .seo-ph > div:first-child { flex: none; }
   #studio-root .seo-ph .seo-dl { margin-top: 0; }
   #studio-root .seo-ph .seo-dl > * { align-self: flex-start; }
-  #studio-root .seo-ph .seo-filter-row { flex: none; justify-content: flex-start; }
+  #studio-root .seo-controls { justify-content: flex-start; }
 }
 @media (max-width: 700px) {
   .report-date-layout { grid-template-columns: minmax(0, 1fr); gap: 16px; }

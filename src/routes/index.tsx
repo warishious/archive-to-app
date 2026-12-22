@@ -7,7 +7,7 @@ import studioCss from "../studio/studio.css?url";
 import { ReportingDateFilter } from "../studio/reporting-date-filter";
 import { STUDIO_SHELL } from "../studio/shell";
 
-const ENGINE_SRC = "/studio/engine.js?v=11";
+const ENGINE_SRC = "/studio/engine.js?v=12";
 const ROOT_ID = "studio-root";
 
 declare global {
