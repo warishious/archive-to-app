@@ -148,8 +148,8 @@ function vSEO(){
   const ctr=BASE.clk.map((c,i)=>c/BASE.imp[i]*100);
   const healthCol=h>=75?"#8fd4ad":"#e7a33e";
   return `
-  <div class="ph"><div><div class="eyebrow">SEO dashboard</div><h1>How patients find ${esc(clinic().name)}</h1><p>Plain-language health of your websites, with what needs you next.</p></div>
-    <div class="end">${reportingControl()}<span class="small">Updated 7 Dec 2026, 13:41 UTC</span><button class="btn sm" data-seodl="1">Download report</button></div></div>
+  <div class="ph seo-ph"><div><div class="eyebrow">SEO dashboard</div><h1>How patients find ${esc(clinic().name)}</h1><p>Plain-language health of your websites, with what needs you next.</p></div>
+    <div class="end seo-dl"><button class="btn sm" data-seodl="1">Download report</button><span class="small">Updated 7 Dec 2026, 13:41 UTC</span></div><div class="seo-filter-row">${reportingControl()}</div></div>
 
   <div class="bento seo-overview">
     <div class="dz-kpis s12">
